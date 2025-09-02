@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SarkariSuccess Hub - Government Exam Preparation</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>🏛️ SarkariSuccess Hub</h1>
+                    <p>Your Gateway to Government Job Success</p>
+                </div>
+                <div class="header-actions">
+                    <div class="search-container">
+                        <input type="text" id="searchInput" placeholder="Search tools..." class="search-input">
+                        <button id="searchBtn" class="search-btn">🔍</button>
+                    </div>
+                    <button id="themeToggle" class="theme-toggle">🌙</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <!-- Sidebar -->
+                <aside class="sidebar hidden" id="sidebar">
+                    <div class="sidebar-header">
+                        <h3 id="sidebarTitle">Categories</h3>
+                        <button id="closeSidebar" class="close-btn">✕</button>
+                    </div>
+                    <div class="sidebar-content" id="sidebarContent">
+                        <!-- Dynamic content -->
+                    </div>
+                </aside>
+
+                <!-- Main Content Area -->
+                <div class="content-main" id="mainContent">
+                    <!-- Welcome Section -->
+                    <section class="welcome-section" id="welcomeSection">
+                        <h2>Welcome to SarkariSuccess Hub</h2>
+                        <p>Your comprehensive platform for government exam preparation with AI-powered tools and analytics</p>
+                        
+                        <!-- Quick Stats -->
+                        <div class="quick-stats">
+                            <div class="stat-card">
+                                <div class="stat-icon">📊</div>
+                                <div class="stat-info">
+                                    <h4>Current Streak</h4>
+                                    <p id="streakCount">7 days</p>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">🎯</div>
+                                <div class="stat-info">
+                                    <h4>Goals Completed</h4>
+                                    <p id="goalsCompleted">3/5</p>
+                                </div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-icon">📈</div>
+                                <div class="stat-info">
+                                    <h4>Avg Score</h4>
+                                    <p id="avgScore">78%</p>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Categories Grid -->
+                    <section class="categories-section" id="categoriesSection">
+                        <h2>Choose Your Preparation Category</h2>
+                        <div class="categories-grid" id="categoriesGrid">
+                            <!-- Dynamic category cards -->
+                        </div>
+                    </section>
+
+                    <!-- Tool Interface -->
+                    <section class="tool-interface hidden" id="toolInterface">
+                        <div class="tool-header">
+                            <button id="backToCategory" class="btn btn--secondary">← Back</button>
+                            <h2 id="toolTitle">Tool Name</h2>
+                        </div>
+                        <div class="tool-content" id="toolContent">
+                            <!-- Dynamic tool content -->
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal hidden" id="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Modal Title</h3>
+                <button id="closeModal" class="close-btn">✕</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Dynamic modal content -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toastContainer">
+        <!-- Dynamic toast notifications -->
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>SarkariSuccess Hub</h4>
+                    <p>Empowering your government exam preparation journey</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#" target="_blank">About Us</a></li>
+                        <li><a href="#" target="_blank">Contact</a></li>
+                        <li><a href="#" target="_blank">Privacy Policy</a></li>
+                        <li><a href="#" target="_blank">Terms of Service</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Popular Exams</h4>
+                    <ul>
+                        <li><a href="#" target="_blank">UPSC</a></li>
+                        <li><a href="#" target="_blank">SSC CGL</a></li>
+                        <li><a href="#" target="_blank">Banking</a></li>
+                        <li><a href="#" target="_blank">Railway</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="social-links">
+                        <a href="#" target="_blank">📘 Facebook</a>
+                        <a href="#" target="_blank">🐦 Twitter</a>
+                        <a href="#" target="_blank">📸 Instagram</a>
+                        <a href="#" target="_blank">💼 LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 SarkariSuccess Hub. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
